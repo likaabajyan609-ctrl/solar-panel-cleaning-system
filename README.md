@@ -44,4 +44,7 @@ The system monitors changes in light intensity to estimate dust accumulation on 
 - Light measurements are used as an indirect estimate of soiling.
 - The system has not been evaluated on a full-scale solar installation.
 
-
+## Installation
+To see the steps for successfully installing MicroPython on the Raspberry Pi Pico 2
+and saving `main.py` on the board, follow the
+[Installation and Setup guide](INSTALLATION.md).
