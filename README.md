@@ -48,3 +48,7 @@ The system monitors changes in light intensity to estimate dust accumulation on 
 To see the steps for successfully installing MicroPython on the Raspberry Pi Pico 2
 and saving `main.py` on the board, follow the
 [Installation and Setup guide](INSTALLATION.md).
+
+## Usage
+After installing the program, before constructing the prototype yourself, follow the [User guide](USAGE.md) to learn about the
+components and their function.
