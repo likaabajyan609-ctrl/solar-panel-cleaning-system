@@ -17,7 +17,7 @@ This section explains how to connect the Raspberry Pi Pico 2, install MicroPytho
 Download the repository as a ZIP file (Code → Download ZIP on GitHub) and extract it, or clone it:
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/likaabajyan609-ctrl/solar-panel-cleaning-system/tree/main>
 ```
 
 The file used on the microcontroller is `main.py`.
