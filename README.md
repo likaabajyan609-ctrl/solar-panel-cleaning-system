@@ -52,3 +52,7 @@ and saving `main.py` on the board, follow the
 ## Usage
 After installing the program, before constructing the prototype yourself, follow the [User guide](USAGE.md) to learn about the
 components and their function.
+
+## Build It Yourself
+The [Build guide](BUILD.md) explains how to assemble the electronics and the
+mechanical parts of the prototype.
