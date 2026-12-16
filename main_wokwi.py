@@ -1,3 +1,10 @@
+#Simulation version of main.py for the Wokwi online simulator.
+#
+# The only difference from main.py is INVERT_LDR = True:
+# Wokwi's light sensor module gives LOWER readings in brighter light,
+# while the real circuit (3V3 -> LDR -> 10 kOhm -> GND) gives HIGHER readings.
+# For the real board, use main.py instead.
+
 from machine import Pin, ADC, PWM
 import time
 
