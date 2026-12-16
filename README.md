@@ -56,3 +56,8 @@ components and their function. Find the block scheme visualizing the program fro
 ## Build It Yourself
 The [Build guide](BUILD.md) explains how to assemble the electronics and the
 mechanical parts of the prototype.
+
+## Simulation
+
+No hardware? You can try the project online in the Wokwi simulator.
+Follow the [Simulation guide](SIMULATION.md).
