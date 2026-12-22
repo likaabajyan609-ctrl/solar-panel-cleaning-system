@@ -68,11 +68,10 @@ def get_loss(a, b, clean_ratio):
 
 
 def led_on():
-    led.duty_u16(65535)
-
+    led.value(1)
 
 def led_off():
-    led.duty_u16(0)
+    led.value(0)
 
 
 # ---------- Start ----------
