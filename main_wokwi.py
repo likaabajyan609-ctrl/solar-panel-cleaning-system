@@ -14,8 +14,7 @@ ldr_b = ADC(27)
 knob = ADC(28)                       
 button = Pin(13, Pin.IN, Pin.PULL_UP)
 
-led = PWM(Pin(14))
-led.freq(1000)
+led = Pin(14, Pin.OUT)
 
 servo = PWM(Pin(15))
 servo.freq(50)
